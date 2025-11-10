@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>You are brilliant</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="letterK.css" />
+</head>
+
+<body>
+  <div class="container">
+    <!-- Carta 1 -->
+    <div class="envlope-wrapper">
+      <div id="envelope1" class="close">
+        <div class="front flap"></div>
+        <div class="front pocket"></div>
+        <div class="letter">
+          <div class="content">
+            <h2>Para Yovana 🌷</h2>
+            <p>Eres una gran mujer que se esfuerza cada día, incluso cuando las cosas no son sencillas. 💪</p>
+          </div>
+        </div>
+        <div class="hearts">
+          <div class="heart a1"></div>
+          <div class="heart a2"></div>
+          <div class="heart a3"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Carta 2 -->
+    <div class="envlope-wrapper">
+      <div id="envelope2" class="close">
+        <div class="front flap"></div>
+        <div class="front pocket"></div>
+        <div class="letter">
+          <div class="content">
+            <p>Nunca te rindas, esre suficiente, eres capaz, eres noble, eres maravillosa. ✨</p>
+          </div>
+        </div>
+        <div class="hearts">
+          <div class="heart a1"></div>
+          <div class="heart a2"></div>
+          <div class="heart a3"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Carta 3 -->
+    <div class="envlope-wrapper">
+      <div id="envelope3" class="close">
+        <div class="front flap"></div>
+        <div class="front pocket"></div>
+        <div class="letter">
+          <div class="content">
+            <p>Mereces toda la felicidad del mundo, porque eres icreible 🌸</p>
+          </div>
+        </div>
+        <div class="hearts">
+          <div class="heart a1"></div>
+          <div class="heart a2"></div>
+          <div class="heart a3"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="reset">
+    <button id="open">Abrir todas</button>
+    <button id="reset">Cerrar todas</button>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+  <script>
+    $(document).ready(function () {
+      const envelopes = $("#envelope1, #envelope2, #envelope3");
+      $("#open").click(function () {
+        envelopes.addClass("open").removeClass("close");
+      });
+      $("#reset").click(function () {
+        envelopes.addClass("close").removeClass("open");
+      });
+    });
+  </script>
+</body>
+</html>
